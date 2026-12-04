@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Will You Marry Me? 💍</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Quicksand:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Floating romantic background hearts -->
+  <div class="bg-hearts" aria-hidden="true" id="bg-hearts"></div>
+
+  <!-- Confetti / celebration layer -->
+  <div class="celebration-layer" aria-hidden="true" id="celebration-layer"></div>
+
+  <main class="page-wrapper">
+    <section class="proposal-card" id="proposal-card">
+      <div class="badge-heart" aria-hidden="true">💍</div>
+
+      <h1 class="question-title" id="question-title">Will you marry me?</h1>
+      <p class="subtitle" id="subtitle">
+        Every moment with you feels like home. Say yes to forever with me?
+      </p>
+
+      <!-- Playful status hint when chasing the "No" button -->
+      <p class="chase-hint" id="chase-hint" aria-live="polite"></p>
+
+      <!-- Action buttons -->
+      <div class="button-group" id="button-group">
+        <button type="button" class="btn btn-yes" id="yes-btn">
+          Yes 💖
+        </button>
+        <button type="button" class="btn btn-no" id="no-btn">
+          No
+        </button>
+      </div>
+
+      <!-- Image holder div & single image tag (replace src paths in data-* or images/ folder) -->
+      <div class="image-holder hidden" id="image-holder">
+        <div class="photo-frame">
+          <img
+            id="proposal-image"
+            src=""
+            data-yes-src="images/images.jpg"
+            data-no-src="images/no.jpg"
+            alt="Proposal moment"
+          />
+          <div class="image-placeholder" id="image-placeholder">
+            <span class="placeholder-icon">🖼️</span>
+            <p class="placeholder-text" id="placeholder-text">
+              
+            </p>
+          </div>
+        </div>
+        <p class="result-caption" id="result-caption"></p>
+        <button type="button" class="btn btn-retry hidden" id="retry-btn">
+          Wait, let me reconsider 💕
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
